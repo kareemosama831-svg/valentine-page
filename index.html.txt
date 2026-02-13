@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Will You Be My Valentine?</title>
+  <style>
+    body {
+      background: linear-gradient(135deg, #ff4e8d, #ff9ecb);
+      font-family: Arial, sans-serif;
+      text-align: center;
+      color: white;
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      margin: 0;
+    }
+
+    .card {
+      background: rgba(255,255,255,0.15);
+      padding: 40px;
+      border-radius: 20px;
+      backdrop-filter: blur(10px);
+      box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+    }
+
+    h1 {
+      font-size: 2.5rem;
+      margin-bottom: 20px;
+    }
+
+    button {
+      padding: 12px 25px;
+      font-size: 1.1rem;
+      border: none;
+      border-radius: 30px;
+      cursor: pointer;
+      margin: 10px;
+      transition: 0.3s;
+    }
+
+    .yes {
+      background: #fff;
+      color: #ff4e8d;
+    }
+
+    .yes:hover {
+      background: #ffe6f0;
+      transform: scale(1.1);
+    }
+
+    .no {
+      background: #ff2e63;
+      color: white;
+      position: relative;
+    }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <h1>Will You Be My Valentine? ❤️</h1>
+    <button class="yes" onclick="yesClick()">Yes 💕</button>
+    <button class="no" onmouseover="moveButton()">No 😢</button>
+  </div>
+
+  <script>
+    function yesClick() {
+      document.body.innerHTML = "<h1 style='color:white;'>YAY!!! ❤️ I can't wait 💕</h1>";
+    }
+
+    function moveButton() {
+      const button = document.querySelector('.no');
+      button.style.position = 'absolute';
+      button.style.top = Math.random() * window.innerHeight + 'px';
+      button.style.left = Math.random() * window.innerWidth + 'px';
+    }
+  </script>
+</body>
+</html>
